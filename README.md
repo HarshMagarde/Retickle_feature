@@ -2,7 +2,7 @@
 
 A static front-end prototype of a product-rental website, built with HTML, CSS and JavaScript and deployed on Vercel.
 
-**Live demo:** [add your Vercel link here]
+**Live demo:** [https://retickledeploy.vercel.app/#home]
 
 ---
 
@@ -87,4 +87,4 @@ This prototype does not collect or analyze data yet. If it were extended into a 
 ## Author
 
 **Harsh Magarde**
-[GitHub](https://github.com/HarshMagarde) · [LinkedIn](https://linkedin.com/in/your-profile) · your.email@example.com
+[GitHub](https://github.com/HarshMagarde) · [LinkedIn](https://www.linkedin.com/in/harsh-magarde-4680902a6/) · harshmagarde123@gmail.com
